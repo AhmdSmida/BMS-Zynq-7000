@@ -1,0 +1,71 @@
+# ==============================================================================
+# Xilinx Vivado / Vitis / SDK Generated Artifacts
+# ==============================================================================
+*.jou
+*.log
+*.str
+*.dmp
+.Xil/
+vivado_pid*.str
+vivado_featurestore.json
+PL/vivado/project/
+PL/vivado/logs/
+PL/vivado/output/
+PL/vivado/*.cache/
+PL/vivado/*.hw/
+PL/vivado/*.ip_user_files/
+PL/vivado/*.runs/
+PL/vivado/*.sim/
+PL/vivado/*.srcs/
+PL/vivado/*.gen/
+PL/vivado/*.xpr
+*.xsa
+*.hdf
+*.bit
+*.bin
+*.ltx
+*.dcp
+
+# Vitis / SDK workspaces & binaries
+PS/workspace/
+PS/output/
+*.elf
+*.o
+*.d
+*.a
+*.map
+
+# ==============================================================================
+# Simulation & Waveform Outputs (Xsim / GHDL / GTKWave)
+# ==============================================================================
+xsim.dir/
+sim_work/
+*.wdb
+*.vcd
+*.ghw
+*.cf
+work-obj*.cf
+*.pb
+
+# ==============================================================================
+# Python & OS Temporary Files
+# ==============================================================================
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+~$*.xlsx
+~$*.docx
+*.tmp
+
+# ==============================================================================
+# Local University Materials, Docs & Helper Scripts (excluded from GitHub)
+# ==============================================================================
+course materials/
+docs/architecture/
+docs/tailored plan/
+docs/report/
+/scripts/
+PS/build_vitis.py
+PS/test/
